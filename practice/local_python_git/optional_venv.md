@@ -5,7 +5,6 @@ installed Python and `pip --user`.
 
 A virtual environment keeps one project's Python packages separate from other
 projects. This is useful when projects need different package versions.
-It is not a security sandbox.
 
 ## Why separate environments?
 
@@ -47,6 +46,3 @@ instead. Do not change its policies to follow this optional example.
 - [Python: creating and using venv](https://docs.python.org/3.13/library/venv.html)
 - [VS Code: Python environments and interpreter selection](https://code.visualstudio.com/docs/python/environments)
 - [pip: user installations and their interaction with virtual environments](https://pip.pypa.io/en/stable/user_guide/#user-installs)
-
-References reviewed September 14, 2026. This page is optional background;
-classroom venv execution is not required or validated by the main walkthrough.

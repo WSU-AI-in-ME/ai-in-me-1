@@ -9,7 +9,7 @@ program or submit any work.
 Use Windows PowerShell. On your own Windows laptop, complete the [Windows setup](windows_setup.md) first. If Practice A is already working, reuse that Python installation; you do not need to repeat Practice A or create another personal repository.
 The example uses a made-up vibration signal for demonstration.
 
-This guide uses the installed Python with user-level packages. The commands are for Windows; macOS and Linux setup is not covered. Screenshots show the classroom PC, so your username and Python installation path may differ.
+Install packages for your Windows user account. The screenshots show a classroom PC, so your username and Python path may differ.
 
 ## 1. Download the project
 
@@ -183,5 +183,3 @@ You can skip these links when following the steps above.
 - [Practice A](practice_a.md) covers creating and saving your own project.
 - [Command reference](quick_reference.md) summarizes the commands.
 - On a shared PC, follow [Before leaving](before_leaving.md) if you signed in.
-
-**Validation:** The complete Windows classroom walkthrough was verified on September 14–15, 2026, including cloning, requirements installation, interpreter selection, GUI execution, automatic image saving, and image preview. This does not establish macOS or Linux compatibility.

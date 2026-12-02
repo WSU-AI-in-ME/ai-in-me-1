@@ -1,7 +1,5 @@
 # Before Leaving the Classroom
 
-**Git Credential Manager account logout and GitHub browser sign-out verified in the classroom on September 14, 2026.**
-
 Use this page when you have finished using GitHub on a shared computer.
 Do not shut down or restart the classroom PC.
 
@@ -11,7 +9,7 @@ For Practice A, in the project terminal, run `git status`. Confirm the branch is
 `origin/main` and the working tree is clean. Also check the latest files and
 graph on GitHub. Save any intentionally untracked personal files separately.
 
-For Practice B, the graph in outputs/ is a local result and is not uploaded
+For Practice B, the graph in `outputs/` is a local result and is not uploaded
 to the course repository. Copy it to personal storage if you want to keep it.
 Do not commit or push just to finish Practice B. If you did not sign in during
 B and already signed out after A, you do not need to repeat account logout.
@@ -73,5 +71,3 @@ session accessible.
 
 - [GCM account management](https://github.com/git-ecosystem/git-credential-manager/blob/main/docs/multiple-users.md)
 - [GitHub browser sign-out](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/switching-between-accounts#removing-accounts-from-the-account-switcher)
-
-Sources reviewed September 14, 2026. The instructor performed the account logout on the classroom PC; the authoring assistant reviewed the screenshot.

@@ -1,6 +1,6 @@
 # PHM 2010 derived features
 
-- [Download the feature table](phm2010_features.csv)
+- [Download the feature table (CSV)](https://raw.githubusercontent.com/WSU-AI-in-ME/ai-in-me-1/main/data/phm2010/features/phm2010_features.csv)
 - [Data dictionary](DATA_DICTIONARY.md)
 - [PHM data overview](../README.md)
 
@@ -72,29 +72,6 @@ shortcut. Whole-record features mix unannotated acquisition/engagement states;
 correlations do not establish causation. These course tasks do not reproduce the
 original challenge benchmark.
 
-## Source, attribution and rights
+## Source and reuse
 
-Primary source: PHM Society, [2010 PHM Society Conference Data Challenge](https://phmsociety.org/phm_competition/2010-phm-society-conference-data-challenge/).
-The official challenge identifies c1/c4/c6 as training cutters. It documents Force
-X/Y/Z in N, Vibration X/Y/Z in g, AE-RMS in V and acquisition at 50 kHz/channel.
-Original wear is in 10^-3 mm, numerically equal to µm.
-
-This course feature table is a derived instructional dataset computed from the
-PHM Society 2010 Data Challenge records. Original data provenance remains with
-the PHM Society Data Challenge source. The course repository does not claim
-ownership of the underlying PHM source data.
-
-The official PHM Society challenge page does not provide an explicit
-dataset-specific license statement in the source documentation reviewed for this
-release. The [third-party Kaggle mirror](https://www.kaggle.com/datasets/rabahba/phm-data-challenge-2010)
-labels its hosted copy **CC0: Public Domain**. This is mirror metadata, not an
-official PHM Society license declaration or proof of rights for every source copy.
-The repository's [MIT license](../../../LICENSE) covers original course code and
-documentation; it does not override third-party dataset rights or relicense the
-underlying PHM data. No redistribution permission should be inferred from that
-repository license.
-
-## Reproducible processing
-
-The [feature dictionary](DATA_DICTIONARY.md) documents scalar feature definitions,
-transformations and column roles. Use the supplied CSV for course activities.
+The table derives from the [2010 PHM Society Conference Data Challenge](https://phmsociety.org/phm_competition/2010-phm-society-conference-data-challenge/). The Kaggle mirror’s CC0 label applies to its hosted copy. See the [course provenance and license notes](../README.md) before redistribution.

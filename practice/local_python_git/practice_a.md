@@ -4,8 +4,7 @@
 
 Follow these steps to run a Python script, put its graph in a README, and save
 your project on GitHub. All code is provided. No answers or submission are required.
-This walkthrough is for Windows laptops and classroom Windows PCs. macOS and Linux setup is not covered. Use Windows PowerShell throughout. Complete the [Windows setup](windows_setup.md)
-first if you are using your own computer.
+Use Windows PowerShell. On a personal computer, complete the [Windows setup](windows_setup.md) first.
 
 The screenshots show an instructor's personal practice account. Use **your own
 GitHub account and repository address**. On classroom PCs, local files and
@@ -407,16 +406,11 @@ Refresh GitHub and confirm the latest commit and five-cycle graph.
 
 ![Updated graph on GitHub.](../../img/local_python_git/practice_a/practice_a_36_github_updated_plot.png)
 
-You have finished the project walkthrough. On a shared computer, continue to
-[Before Leaving the Classroom](before_leaving.md).
-
 ## Continue or finish
 
 Continue with [Practice B](practice_b.md) to download and run a provided project, or use the [command reference](quick_reference.md) for a reminder. On a shared PC, complete [Before leaving](before_leaving.md).
 
 ## Tips for later
-
-These are possibilities, not additional tasks.
 
 - **Keep two results:** Save a second image with a different name and add another Markdown image line.
 - **Add links:** `[Python website](https://www.python.org/)` creates a clickable link.
@@ -429,8 +423,3 @@ These are possibilities, not additional tasks.
 - [Git staging](https://git-scm.com/docs/git-add)
 - [pip user installations](https://pip.pypa.io/en/stable/user_guide/#user-installs)
 - [VS Code Python selection](https://code.visualstudio.com/docs/python/environments)
-
-Instructor validation: the core Windows classroom workflow was verified with
-screenshots on September 14, 2026 using Python 3.13 and user-level NumPy
-2.5.3/Matplotlib 3.11.2. Git Credential Manager logout and GitHub browser sign-out
-were also verified in the classroom on September 14, 2026.

@@ -4,10 +4,7 @@
 - [CSV](phm2010_features.csv)
 
 One row is one full recorded cut. There are 56 columns; 42 are sensor-derived
-features. Roles below are disjoint; the approved 11 default predictors are marked
-Yes. All features are available for learning, but are not automatically model
-inputs. The defaults use physical interpretation and known redundancy, not
-full-dataset performance optimization.
+features. The **Default predictor** column marks the 11 features used in the introductory models. These were chosen using physical interpretation and known redundancy.
 
 For one channel, let `x_i` be sample i, `n` the sample count, `m` its raw mean,
 and `fs = 50000 Hz`. Force XYZ uses N, Vibration XYZ uses g, and AE-RMS uses V.
