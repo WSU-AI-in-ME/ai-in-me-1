@@ -4,35 +4,19 @@
 Wayne State University<br>
 Department of Mechanical Engineering
 
-This repository contains the student-facing notebooks, practice materials, and
-curated course data used in ME 5995.
+Use this repository to open course notebooks and find the data they use. Check Canvas for assignment requirements, deadlines and submissions.
 
-## Start Here
+## Find your materials
 
-- [Lab Index](Lab_index.ipynb): guided instruction and assessed checkpoints
-- [Practice Index](Practice_index.ipynb): optional, ungraded self-study with solutions
-- [Homework Index](Homework_index.ipynb): independent, graded assignments
-- [Dataset Catalog](data/README.md): curated course datasets and documentation
+| Material | Browse on GitHub | Open notebooks in Colab |
+|---|---|---|
+| Labs | [Lab notebooks](labs/README.md) | [Lab index](Lab_index.ipynb) |
+| Practice | [Exercises, self-check solutions and local Python guides](practice/README.md) | [Practice index](Practice_index.ipynb) |
+| Homework | [Homework starters](homework/README.md) | [Homework index](Homework_index.ipynb) |
 
-## Using This Repository
+In an index, find the activity and select **Open in Colab**. Save a personal copy before editing. Lab 0 is required, ungraded submission practice. Practice notebooks are optional and include worked solutions.
 
-Open individual notebooks using the links provided in the indexes and the
-**Open in Colab** buttons. You do not need to clone or download the entire
-repository unless instructed.
-
-Check Canvas for assigned work, deadlines, grading and submission instructions.
-
-## Repository Guide
-
-| Folder or file | Purpose |
-|---|---|
-| `labs/` | Guided activities, ungraded submission practice, and assessed work |
-| `practice/` | Optional, ungraded examples, exercises, and self-check solutions |
-| `homework/` | Student-facing homework starter notebooks |
-| `data/` | Curated data files, dataset documentation, and provenance notes |
-
-Practice is normally not submitted. Solutions are available for self-checking;
-try the problems before opening the solution.
+For data files, feature definitions and source information, use the [dataset catalog](data/README.md).
 
 ## Notebook and Code Expectations
 

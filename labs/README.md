@@ -1,7 +1,6 @@
 # Labs
 
-Lab 0 is a required but ungraded submission practice completed with the
-instructor. Later labs combine guided instruction with assessed checkpoints.
+Complete Lab 0 with the instructor to practice submitting a notebook. It is required and ungraded. Later labs include graded checkpoints.
 
 Use the [Lab Index](../Lab_index.ipynb) to open the current student notebooks.
 
@@ -34,8 +33,7 @@ Use the [Lab Index](../Lab_index.ipynb) to open the current student notebooks.
 
 - [Lab 7: Anomaly Detection with Manufacturing Sound](week08/lab07_normal_only_anomaly_detection.ipynb)
 
-  Normal-only PCA fitting, validation threshold selection and a frozen same-ID
-  MIMII evaluation. Four checkpoints; the feature table loads directly.
+  Fit PCA to normal fan recordings, choose a threshold on validation data, and test it on recordings from the same fan ID.
 
 ## Week 9
 
@@ -44,6 +42,10 @@ Use the [Lab Index](../Lab_index.ipynb) to open the current student notebooks.
 ## Week 10
 
 - [Lab 9: Compare Training and Validate a Sound Classifier](week10/lab09_training_and_validation.ipynb)
+
+## Week 12: Lab 10 Team Progress Presentations
+
+For Lab 10, teams present their project progress in class. See the Canvas assignment for instructions.
 
 ## Submission Guidelines
 

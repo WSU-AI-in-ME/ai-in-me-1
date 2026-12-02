@@ -29,7 +29,7 @@ independent of the weekly Practice notebooks and are not prerequisites.
 
 - **[Practice 1: Python Fundamentals for Engineering](week01/practice01_python_fundamentals.ipynb)**
 
-  [Practice 1 Solution](week01/practice01_python_fundamentals_solution.ipynb): for self-checking after your attempt.
+  [Practice 1 Solution](week01/practice01_python_fundamentals_solution.ipynb)
 
 ## Week 2: Scientific Computing Fundamentals
 
@@ -38,7 +38,7 @@ independent of the weekly Practice notebooks and are not prerequisites.
   Explore arrays, pandas, statistics and plots in six independent modules.
   Start with the 12-exercise short route or choose from the 30-exercise bank.
 
-  [Practice 2 Solution](week02/practice02_scientific_computing_solution.ipynb): one possible approach, for self-checking after your attempt.
+  [Practice 2 Solution](week02/practice02_scientific_computing_solution.ipynb)
 
 ## Week 3: Manufacturing Signals and Feature Engineering
 
@@ -48,7 +48,7 @@ independent of the weekly Practice notebooks and are not prerequisites.
   Choose a Short, Standard or Debugging route from the 25-exercise bank.
   The PHM transfer activity is optional.
 
-  [Practice 3 Solution](week03/practice03_manufacturing_signals_and_feature_engineering_solution.ipynb): one possible approach, for self-checking after your attempt.
+  [Practice 3 Solution](week03/practice03_manufacturing_signals_and_feature_engineering_solution.ipynb)
 
 ## Week 4: Regression for Tool Wear Estimation and Prediction
 
@@ -60,12 +60,9 @@ independent of the weekly Practice notebooks and are not prerequisites.
 
 - **[Practice 5: Classification and Model Performance Evaluation](week05/practice05_classification_experiments.ipynb)**
 
-  Sixteen exercises in five independent modules: metrics, kNN, Gaussian Naive
-  Bayes, PHM classification and optional LDA/QDA. Recommended route:
-  A1, A2, B1, B3, C2, D2; run each module setup and the C warm-up before C2.
-  Choose selected activities; completing the full bank is not required.
+  Explore classification metrics, k-nearest neighbors and Gaussian Naive Bayes. For a shorter route, complete A1, A2, B1, B3, C2 and D2. Run each module’s setup and the C warm-up before C2.
 
-  [Practice 5 Solution](week05/practice05_classification_experiments_solution.ipynb): self-check after your attempt.
+  [Practice 5 Solution](week05/practice05_classification_experiments_solution.ipynb)
 
 - Optional [Lab 5 follow-up](week05/practice05_lab_followup.ipynb) and
   [self-check solution](week05/practice05_lab_followup_solution.ipynb): Logistic
@@ -78,7 +75,7 @@ independent of the weekly Practice notebooks and are not prerequisites.
   Start with six basic tree/Random Forest activities and guided feature importance.
   Eleven additional examples are optional.
 
-  [Practice 7 self-check solution](week07/practice07_decision_trees_and_ensembles_solution.ipynb): attempt the comparisons before reading.
+  [Practice 7 self-check solution](week07/practice07_decision_trees_and_ensembles_solution.ipynb)
 
 ## Week 8: Unsupervised Learning and Anomaly Detection
 
@@ -88,7 +85,7 @@ independent of the weekly Practice notebooks and are not prerequisites.
   with synthetic data. Four additional experiments are optional; no external
   files are required.
 
-  [Practice 8 self-check solution](week08/practice08_pca_clustering_and_anomaly_detection_solution.ipynb): attempt the comparisons before reading.
+  [Practice 8 self-check solution](week08/practice08_pca_clustering_and_anomaly_detection_solution.ipynb)
 
 ## Week 9: Sound Preprocessing
 
@@ -102,7 +99,7 @@ independent of the weekly Practice notebooks and are not prerequisites.
 
   [Practice 10 self-check solution](week10/practice10_tensorflow_sound_classification_solution.ipynb)
 
-## Week 12
+## Week 12: Hyperparameter Tuning and Regularization
 
 - **[Hyperparameter Tuning and Regularization](week12/practice12_hyperparameter_tuning_and_regularization.ipynb)**
 
@@ -110,7 +107,7 @@ independent of the weekly Practice notebooks and are not prerequisites.
 
   [Practice 12 self-check solution](week12/practice12_hyperparameter_tuning_and_regularization_solution.ipynb)
 
-## Week 13
+## Week 13: Limited-Data Learning
 
 - **[Limited-Data Learning with Manufacturing Sounds](week13/practice13_limited_data_learning.ipynb)**
 

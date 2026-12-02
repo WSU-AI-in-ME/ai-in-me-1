@@ -1,61 +1,33 @@
-# MIMII Log-Mel Teaching Dataset
+# MIMII log-mel features for machine-type classification
 
-This course-derived dataset contains unstandardized log-mel inputs from 800 normal
-MIMII public 1.0 recordings: fan, pump, slider and valve, four local IDs per type,
-50 recordings per type/ID. Each ten-second parent yields ten nonoverlapping
-one-second segments. This is machine-type classification, not fault diagnosis
-or the original MIMII anomalous-sound benchmark.
+Use these features to distinguish four types of machines by sound. The course selected 800 normal MIMII public 1.0 recordings from fans, pumps, sliders and valves. Each type includes four local machine IDs with 50 recordings per ID. The original MIMII task is anomalous-sound detection.
 
-## Source, transformations and license
+## Files
 
-Original authors: Harsh Purohit, Ryo Tanabe, Kenji Ichige, Takashi Endo, Yuki Nikaido,
-Kaori Suefusa and Yohei Kawaguchi (Hitachi, Ltd.), 2019.
-[MIMII public 1.0](https://zenodo.org/records/3384388), DOI10.5281/zenodo.3384388;
-[dataset paper](https://arxiv.org/abs/1909.09347). Source/license reviewed October29,2026.
-The source is CC BY-SA4.0; retain LICENSE_DATA.txt, attribution and ShareAlike terms.
-The data license is separate from the repository software license.
+| File | Contents |
+|---|---|
+| [Feature arrays](logmel.npz) | Unstandardized log-mel power for 8,000 one-second segments. `X` has shape (8000, 32, 61): segments, mel bands and time frames. |
+| [Recording manifest](recordings.csv) | One row per ten-second recording, with original filename, checksums, machine type, local ID and partition. |
+| [Feature dictionary](FEATURE_DICTIONARY.md) | Array keys, shapes, units and extraction settings. |
+| [32-unit reference results](baseline32_summary.csv) | Reference model size, selected epoch, validation loss and recording-level test accuracy. |
+| [Checksums](checksums.json) | SHA-256 hashes for verifying the distributed files. |
 
-Course changes: normal-recording selection, Channel1 retention, segmentation,
-fixed-reference log-mel extraction and added labels/lineage/partitions. Source
-WAVs are not included. Source paths and hashes are retained in recordings.csv.
-The exact frozen selection is the list of source_file entries in recordings.csv;
-use those entries to reproduce this cohort rather than drawing a new random
-sample. Original filenames are preserved in those paths. Within each type/ID,
-the supplied partition column is authoritative; it must not be recreated by a
-segment-level random split.
+The integer labels in `y` are 0 (fan), 1 (pump), 2 (slider) and 3 (valve). Use `recording_index` to look up each segment's parent in the manifest. Only the log-mel values are model inputs. The notebooks cache the compressed feature archive after downloading it.
 
-Each source is 16kHz PCM16, ten seconds, from the 0dB factory-background mixture.
-The exact feature recipe is frame512, periodic Hann, hop256, no padding, squared
-rFFT magnitude, 32 Slaney area-normalized mel filters over0-8000Hz, then
-10*log10(max(mel_power,1e-12)/1.0). Values are relative digital log-power, not dB SPL.
-See FEATURE_DICTIONARY.md. Do not substitute generic library defaults.
+## How the features were made
 
-## Files and observation units
+Each original recording contains ten seconds of 16 kHz PCM16 audio from the 0 dB factory-background mixture. The course retained microphone channel 1 and divided each recording into ten nonoverlapping one-second segments. For each segment, processing used a 512-sample periodic Hann window, a 256-sample hop, no padding, squared real FFT magnitudes and 32 Slaney area-normalized mel filters spanning 0 to 8,000 Hz. The final transform was `10 * log10(max(mel_power, 1e-12) / 1.0)`. Values express digital log-power relative to a fixed reference. Measuring sound pressure level would require acoustic calibration.
 
-- logmel.npz: X(8000,32,61), float32; y(8000,), integer class targets0-3;
-  recording_index(8000,), recording_id(800,), machine_id(800,), class_names(4,).
-- recordings.csv: one row per parent, original source path/checksums, type/ID,
-  audio properties and the fixed partition. ID labels are local within type.
-- baseline32_summary.csv: matched32-unit model results for the stated teaching
-  configuration; no weights or executable Homework solution are included.
-- FEATURE_DICTIONARY.md and LICENSE_DATA.txt: exact representation and provenance.
-- checksums.json: integrity evidence for release tooling; students do not implement
-  SHA checks as part of their learning tasks.
+To reproduce the selection, use the original paths in the manifest’s `source_file` column. Those paths identify source WAV files in the MIMII archive.
 
-Labels are0 fan,1 pump,2 slider,3 valve. Identifiers, targets and partition names
-are metadata, not model inputs. recording_index maps each segment to its parent row.
+## Partitions and reference results
 
-## Split, scaling and interpretation
+Use the manifest’s `partition` column to keep all segments from a recording together. With seed 20261026, each machine type and ID contributed 30 training, 10 validation and 10 test recordings. Across all groups, the partitions contain 480, 160 and 160 recordings, respectively. Compute the training mean and population standard deviation over the training elements and reuse them for validation and testing. Practice 13 specifies a smaller target training set and uses source-training statistics for its transfer comparison.
 
-The fixed seed20261026 manifest has30/10/10 parents per type/ID, totaling480/160/160
-parents and4800/1600/1600 segments. All siblings remain together. Fit one mean and
-population SD on all training elements, and reuse them on validation/test. The
-NPZ is not standardized; do not fit a transform to the full X array.
+The reference classifier has 32 ReLU hidden units and four softmax outputs. It was trained for 40 epochs with Adam, a learning rate of 0.001, batch size 32 and seed 9. The selected checkpoint had the lowest validation loss. Its test accuracy describes recordings from machine IDs represented in training.
 
-The baseline has one32-ReLU hidden layer, four softmax outputs, Adam0.001, batch32,
-40epochs, seed9 and minimum-validation-loss checkpoint selection. Its results
-are illustrative, not score targets. This is same-ID evaluation on reused course
-data, not unseen-ID or untouched external testing.
+## Source and license
 
-The compressed NPZ is about54.2MB; all other files are small. The provided notebook
-setup caches the files so repeated runs do not repeatedly download them.
+Harsh Purohit, Ryo Tanabe, Kenji Ichige, Takashi Endo, Yuki Nikaido, Kaori Suefusa and Yohei Kawaguchi (Hitachi, Ltd., 2019) created MIMII public 1.0. The course reviewed the source and license on October 29, 2026. [MIMII public 1.0, DOI 10.5281/zenodo.3384388](https://zenodo.org/records/3384388) / [Dataset paper](https://arxiv.org/abs/1909.09347)
+
+The course selected normal recordings, retained one channel, segmented the audio, computed log-mel features and added machine-type labels and recording-level partitions. Retain attribution, identify changes and follow the ShareAlike terms when redistributing these data. [CC BY-SA 4.0 data notice](LICENSE_DATA.txt)
