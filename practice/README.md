@@ -109,3 +109,11 @@ independent of the weekly Practice notebooks and are not prerequisites.
   Explore weight updates and dropout masks, then compare MIMII models using validation cross-entropy.
 
   [Practice 12 self-check solution](week12/practice12_hyperparameter_tuning_and_regularization_solution.ipynb)
+
+## Week 13
+
+- **[Limited-Data Learning with Manufacturing Sounds](week13/practice13_limited_data_learning.ipynb)**
+
+  Vary recording gain and fine-tune a pretrained MLP using eight labeled target recordings.
+
+  [Practice 13 self-check solution](week13/practice13_limited_data_learning_solution.ipynb)
