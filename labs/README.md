@@ -14,7 +14,6 @@ Open the [Lab Index](../Lab_index.ipynb) to run a notebook in Colab. Complete La
 | 8 | [Lab 7: Anomaly Detection with Manufacturing Sound](week08/lab07_normal_only_anomaly_detection.ipynb) |
 | 9 | [Lab 8: Build a Neural Network for Manufacturing Sound](week09/lab08_neural_network_sound_classification.ipynb) |
 | 10 | [Lab 9: Compare Training and Validate a Sound Classifier](week10/lab09_training_and_validation.ipynb) |
-| 12 | Lab 10: Team progress presentations in class. See Canvas for instructions. |
 
 ## Submission
 

@@ -15,8 +15,6 @@ notebooks. Check Canvas for deadlines, grading and submission requirements.
 
 - [Homework 4: Select and Evaluate Tree Models](hw04_tree_and_random_forest_selection.ipynb)
 
-  Train on cutter c1, select a model using c4, and evaluate it on c6.
-
 - [Homework 5: Practice a Neural Network Coding Workflow](hw05_neural_network_classification.ipynb)
 
 ## Submission Guidelines
