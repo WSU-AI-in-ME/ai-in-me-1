@@ -16,5 +16,6 @@ Practice is optional and ungraded. Try the exercises before opening the solution
 | 10 | [TensorFlow for Manufacturing Sound Classification](week10/practice10_tensorflow_sound_classification.ipynb) | [Solution](week10/practice10_tensorflow_sound_classification_solution.ipynb) |
 | 12 | [Hyperparameter Tuning and Regularization](week12/practice12_hyperparameter_tuning_and_regularization.ipynb) | [Solution](week12/practice12_hyperparameter_tuning_and_regularization_solution.ipynb) |
 | 13 | [Limited-Data Learning with Manufacturing Sounds](week13/practice13_limited_data_learning.ipynb) | [Solution](week13/practice13_limited_data_learning_solution.ipynb) |
+| Special | [Classifying Machine Sounds with a CNN](special_cnn/special_practice_cnn_logmel.ipynb) | [Solution](special_cnn/special_practice_cnn_logmel_solution.ipynb) |
 
 [Local Python and Git guides for Windows](local_python_git/README.md)
